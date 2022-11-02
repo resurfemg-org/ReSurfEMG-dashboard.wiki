@@ -1,0 +1,1 @@
+Welcome to the ReSurfEMG-dashboard wiki! This tool is under development. The ReSurfEMG-dashboard already allows researchers to implement pre-processing on EMG data and save results. 
